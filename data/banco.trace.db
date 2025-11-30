@@ -1,0 +1,3 @@
+2025-11-30 20:06:39.348247-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select from [*]* Produto"; expected "identifier"; SQL statement:
+select from * Produto [42001-232]
